@@ -382,7 +382,7 @@ In the case of receive type, we see that the result of a call to `receiveType`{:
 * `select`{: .language-freest } is not an expression. It must be used with a label (an upper-case id), as in, e.g., `select Done`{: .language-freest }. Then, `select Done`{: .language-freest } has all types of the form `+{Done: U, ...} -> U`{: .language-freest }.
 * `receiveType`{: .language-freest } is an expression. It has all the types of the form `(?type (a : k). U) -> (exists (a : k), U)`{: .language-freest }.
 
-The problem with type schemes is that the type checker *cannot infer* a FreeST type for the expression.
+The problem with type schemes is that the type checker may not be able to infer a FreeST type for the expression.
 ```bash
 $ freest -i
 The FreeST Compiler, version 5.0, https://freest-lang.github.io/, :h for help

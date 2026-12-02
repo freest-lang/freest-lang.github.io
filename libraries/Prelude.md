@@ -456,6 +456,29 @@ foldr : forall #m #n (a : *T) (b : m T) -> (a -> b -n-> b) -> b -> [a] -m-> b
 Right fold: combines the elements of a list with an accumulator function,
 processing the list right to left.
 
+### `take`
+{: .no_toc}
+```freest
+take : forall (a : *T) -> Int -> [a] -> [a]
+```
+The prefix of a list of the given length, or the whole list if it is shorter.
+
+### `drop`
+{: .no_toc}
+```freest
+drop : forall (a : *T) -> Int -> [a] -> [a]
+```
+The suffix of a list after the given number of elements, or the empty list if
+it is shorter.
+
+### `splitAt`
+{: .no_toc}
+```freest
+splitAt : forall (a : *T) -> Int -> [a] -> ([a], [a])
+```
+Splits a list at the given position. Equivalent to `(take n xs, drop n xs)`,
+but traverses the list only once.
+
 ### `takeWhile`
 {: .no_toc}
 ```freest
