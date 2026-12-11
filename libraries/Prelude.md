@@ -412,6 +412,14 @@ init : forall (a : *T) -> [a] -> [a]
 ```
 Every element of a list except the last. Errors on the empty list.
 
+### `(!!)`
+{: .no_toc}
+```freest
+(!!) : forall (a : *T) -> [a] -> Int -> a
+```
+The element at the given position, counting from 0: `xs !! n`. Errors on a
+negative index or one past the end of the list.
+
 ### `length`
 {: .no_toc}
 ```freest
